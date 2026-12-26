@@ -1,0 +1,557 @@
+@media (min-width: 961px) and (max-width: 1190px) {
+  .shell {
+    grid-template-columns: 160px minmax(0, 1fr) 328px;
+    padding-left: 18px;
+    padding-right: 18px;
+    gap: 17px;
+  }
+  nav button {
+    font-size: 15px;
+    gap: 11px;
+    padding-left: 10px;
+  }
+  .left .primary {
+    padding: 12px 10px;
+  }
+  .reward-head {
+    gap: 7px;
+    padding: 15px 10px;
+  }
+  .reward-head h2 {
+    font-size: 14px;
+  }
+  .reward-head p {
+    font-size: 10.5px;
+  }
+  .reward-head strong {
+    font-size: 11px;
+    padding: 6px;
+  }
+  .reward-body {
+    padding: 10px;
+  }
+  .task {
+    padding: 12px 9px;
+    gap: 8px;
+  }
+  .task b {
+    font-size: 13px;
+  }
+  .task small {
+    font-size: 11.5px;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .filters button {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+  .composer,
+  .post {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .author {
+    gap: 9px;
+  }
+}
+@media (max-width: 960px) {
+  :root {
+    --top: 61px;
+    --bottom: calc(68px + env(safe-area-inset-bottom));
+    --radius: 16px;
+  }
+  .desktop-only,
+  .left .desktop-only {
+    display: none;
+  }
+  .shell {
+    max-width: 630px;
+    padding: 0 12px;
+    gap: 0;
+  }
+  header {
+    border-bottom: 0;
+    position: static;
+  }
+  .topbar {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "title account" "search search";
+  }
+  .mobile-title {
+    display: block;
+    grid-area: title;
+    font-size: 24px;
+    padding-left: 4px;
+    letter-spacing: -0.4px;
+  }
+  .account-bar {
+    grid-area: account;
+    gap: 10px;
+    padding-right: 3px;
+    height: var(--top);
+  }
+  .account-bar .theme {
+    width: 30px;
+    height: 32px;
+  }
+  .theme svg {
+    width: 24px;
+  }
+  .profile {
+    padding: 2px;
+  }
+  .profile .avatar {
+    width: 33px;
+    height: 33px;
+  }
+  .mobile-profile {
+    display: flex;
+    border-radius: 50%;
+    border: 1px solid var(--text);
+  }
+  .points {
+    height: 26px;
+    font-size: 13px;
+    padding: 3px 6px 3px 9px;
+  }
+  .points .coin {
+    width: 18px;
+    height: 18px;
+  }
+  .compact {
+    font-size: 14px;
+    padding: 7px 16px;
+  }
+  .search {
+    grid-area: search;
+    margin: 7px 0 26px;
+    gap: 7px;
+  }
+  .search input {
+    padding: 11px 9px;
+    background: var(--bg);
+    height: 44px;
+    font-size: 15px;
+    border-radius: 11px;
+  }
+  .search > .icon {
+    position: static;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--strong);
+  }
+  .search svg {
+    width: 18px;
+  }
+  .layout {
+    display: block;
+  }
+  .left {
+    display: contents;
+  }
+  main {
+    padding: 0 0 calc(var(--bottom) + 28px);
+  }
+  .mobile-rewards {
+    display: block;
+    margin: 0 0 12px;
+  }
+  nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    justify-content: center;
+    padding: 6px max(0px, calc(50% - 312px)) env(safe-area-inset-bottom);
+    height: var(--bottom);
+    z-index: 10;
+    background: var(--bg);
+    border-top: 1px solid var(--edge);
+  }
+  nav button {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    gap: 5px;
+    font-size: 11px;
+    line-height: 1.2;
+    padding: 3px 0 7px;
+    color: var(--dim);
+    font-weight: 510;
+  }
+  nav .active {
+    color: #5287ff;
+    background: transparent;
+    font-weight: 610;
+  }
+  nav button:nth-child(4) svg {
+    color: #ffc344;
+  }
+  nav svg {
+    width: 24px;
+    height: 24px;
+  }
+  .fab {
+    display: flex;
+    position: fixed;
+    bottom: calc(var(--bottom) + 12px);
+    right: max(calc((100vw - 630px) / 2 + 18px), 18px);
+    color: var(--blue);
+    border: 1px solid var(--strong);
+    background: var(--bg);
+    box-shadow:
+      0 7px 14px #1767d42b,
+      inset 0 0 15px #187aff32;
+    width: 42px;
+    height: 42px;
+    z-index: 7;
+  }
+  .toast {
+    bottom: calc(var(--bottom) + 20px);
+    font-size: 14px;
+  }
+  .reward-head {
+    padding: 13px 14px;
+  }
+  .reward-head strong {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  .task {
+    padding: 13px 12px;
+    gap: 10px;
+  }
+  .task small {
+    font-size: 12px;
+  }
+  .task strong {
+    font-size: 12px;
+  }
+  .task b {
+    font-size: 14px;
+  }
+  .reward-body {
+    padding: 12px 13px;
+  }
+  .composer {
+    padding: 9px 9px 10px;
+    background: var(--bg);
+  }
+  .composer h2 {
+    font-size: 18px;
+  }
+  .segments {
+    font-size: 12px;
+  }
+  .segments button {
+    padding: 4px 12px;
+  }
+  .notice {
+    margin-top: 12px;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  .composer textarea {
+    padding: 16px 8px 8px;
+    font-size: 16px;
+    min-height: 66px;
+  }
+  .tools {
+    border-color: var(--body);
+    padding-top: 9px;
+    gap: 0;
+  }
+  .tools .icon {
+    height: 34px;
+    width: 32px;
+  }
+  .tools svg {
+    width: 20px;
+    height: 20px;
+  }
+  .promote {
+    font-size: 14px;
+    margin-left: 4px;
+    gap: 4px;
+    padding: 6px;
+  }
+  .post-btn {
+    padding: 7px 16px;
+    border-radius: 17px;
+    background: var(--bg);
+    border-color: var(--body);
+    color: var(--text);
+    font-size: 14px;
+    gap: 6px;
+  }
+  .post-btn:hover {
+    background: var(--tint);
+  }
+  .feed {
+    margin: 13px -2px 0;
+  }
+  .filters {
+    margin: 0 -10px 10px;
+    padding: 18px 10px 0;
+    border-top: 1px solid var(--edge);
+    gap: 10px;
+  }
+  .filters button {
+    font-size: 11.5px;
+    padding: 7px 11px;
+    line-height: 1.45;
+  }
+  .filters [aria-pressed="true"] {
+    background: none;
+  }
+  .post {
+    padding: 16px 16px 9px;
+    margin-bottom: 10px;
+    background: color-mix(in srgb, var(--bg) 80%, var(--card));
+    border-color: color-mix(in srgb, var(--edge) 90%, var(--dim));
+  }
+  .boosted {
+    font-size: 12px;
+    gap: 7px;
+    margin-bottom: 11px;
+  }
+  .author {
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .author > button:first-child {
+    align-self: center;
+  }
+  .name button,
+  .follow {
+    font-size: 14px;
+  }
+  .name {
+    gap: 6px;
+  }
+  .follow {
+    padding: 4px 11px;
+  }
+  .handle,
+  time {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .handle {
+    font-size: 14px;
+    color: color-mix(in srgb, var(--dim) 74%, var(--body));
+  }
+  time {
+    font-size: 12px;
+    margin-top: 2px;
+  }
+  time:before {
+    display: none;
+  }
+  .more {
+    width: 20px;
+  }
+  .content {
+    font-size: 16px;
+    margin-top: 11px;
+  }
+  .earn {
+    font-size: 11.5px;
+    padding: 5px 9px;
+    margin-top: 8px;
+    gap: 6px;
+  }
+  .actions {
+    margin-top: 6px;
+    padding-top: 6px;
+  }
+  .actions button {
+    gap: 7px;
+  }
+  .bonus {
+    font-size: 10px;
+    padding: 3px 5px;
+  }
+  .attachment {
+    margin-top: 6px;
+  }
+  .sheet {
+    padding: 16px 17px 20px;
+  }
+}
+@media (max-width: 560px) {
+  header {
+    position: sticky;
+    top: 0;
+  }
+  .search {
+    margin-bottom: 0;
+    padding-bottom: 9px;
+  }
+  .layout {
+    padding-top: 17px;
+  }
+  html {
+    scroll-padding-top: 117px;
+  }
+  dialog:not(.wide) {
+    width: 100%;
+    min-width: 100%;
+    margin: auto 0 0;
+    border-radius: 22px 22px 0 0;
+    border-bottom: 0;
+    padding: 0 0 env(safe-area-inset-bottom);
+  }
+}
+@media (min-width: 561px) and (max-width: 960px) {
+  .filters button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+  .task b {
+    font-size: 15px;
+  }
+  .task small {
+    font-size: 13px;
+  }
+  .composer {
+    padding: 15px;
+  }
+  .task {
+    padding: 15px;
+  }
+  html {
+    scroll-padding-top: 10px;
+  }
+}
+@media (max-width: 389px) {
+  .shell {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .reward-head {
+    padding: 12px 10px;
+    gap: 7px;
+  }
+  .reward-head h2 {
+    font-size: 14px;
+  }
+  .reward-head p {
+    font-size: 10.7px;
+  }
+  .reward-head strong {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+  .reward-body {
+    padding: 10px;
+  }
+  .task {
+    gap: 8px;
+    padding: 12px 9px;
+  }
+  .task b {
+    font-size: 13px;
+  }
+  .task strong,
+  .task small {
+    font-size: 11px;
+  }
+  .task .orb,
+  .medal {
+    width: 32px;
+    height: 32px;
+  }
+  .segments button {
+    padding: 4px 9px;
+  }
+  .composer h2 {
+    font-size: 17px;
+  }
+  .notice {
+    font-size: 11.5px;
+  }
+  .author {
+    gap: 8px;
+  }
+  .name button {
+    font-size: 13px;
+  }
+  .post {
+    padding: 14px 13px 8px;
+  }
+  .badge {
+    font-size: 9px;
+  }
+  .promote {
+    font-size: 13px;
+    padding: 4px;
+  }
+  .post-btn {
+    padding: 7px 13px;
+  }
+  .filters {
+    margin-left: -8px;
+    margin-right: -8px;
+  }
+  .search input {
+    font-size: 14px;
+  }
+  .earn {
+    font-size: 11px;
+  }
+}
+@media (max-width: 350px) {
+  .badge {
+    display: none;
+  }
+  .reward-head h2 {
+    font-size: 13px;
+  }
+  .reward-head p {
+    font-size: 10px;
+  }
+  .task strong {
+    font-size: 10px;
+    padding: 5px 6px;
+  }
+  .segments button {
+    padding: 4px 7px;
+  }
+  .composer h2 {
+    font-size: 16px;
+  }
+  .post-btn {
+    padding: 7px 11px;
+  }
+  .tools .icon {
+    width: 29px;
+  }
+  .promote {
+    margin-left: 0;
+  }
+  nav button {
+    font-size: 10px;
+  }
+  .actions {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "orbit-social",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node scripts/local.js",
+    "test": "node scripts/local.js --test",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "10.4.3"
+  }
+}
